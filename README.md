@@ -2,7 +2,7 @@
 
 **macOS 与 Windows 原生打开、编辑并原位无损保存 Microsoft Project（`.mpp`）工程进度计划**
 
-[![Latest Release](https://img.shields.io/github/v/release/limin640/mpp-edit-releases?label=最新版本)](https://github.com/limin640/mpp-edit-releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/limin640/mpp-edit-rust?label=最新版本)](https://github.com/limin640/mpp-edit-rust/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-blue)]()
 [![Website](https://img.shields.io/badge/官网-mpp.pikaware.com-brightgreen)](https://mpp.pikaware.com/)
 
@@ -46,11 +46,11 @@ MPP Edit 是一款**原生桌面软件**，让你在 macOS（Apple Silicon / Int
 
 | 平台 | 安装包 | 大小 |
 |---|---|---|
-| macOS（Apple Silicon + Intel 通用） | [MPP-Edit-Rust-macOS-universal.dmg](https://github.com/limin640/mpp-edit-releases/releases/latest/download/MPP-Edit-Rust-macOS-universal.dmg) | ~17 MB |
-| Windows 10/11 x64（标准安装程序） | [MPP-Edit-Windows-x64-Setup.exe](https://github.com/limin640/mpp-edit-releases/releases/latest/download/MPP-Edit-Windows-x64-Setup.exe) | ~5.3 MB |
-| Windows 10/11 x64（免安装压缩包） | [MPP-Edit-Windows-x64.zip](https://github.com/limin640/mpp-edit-releases/releases/latest/download/MPP-Edit-Windows-x64.zip) | ~7.5 MB |
+| macOS（Apple Silicon + Intel 通用） | [MPP-Edit-Rust-macOS-universal.dmg](https://github.com/limin640/mpp-edit-rust/releases/latest/download/MPP-Edit-Rust-macOS-universal.dmg) | ~17 MB |
+| Windows 10/11 x64（标准安装程序） | [MPP-Edit-Windows-x64-Setup.exe](https://github.com/limin640/mpp-edit-rust/releases/latest/download/MPP-Edit-Windows-x64-Setup.exe) | ~5.3 MB |
+| Windows 10/11 x64（免安装压缩包） | [MPP-Edit-Windows-x64.zip](https://github.com/limin640/mpp-edit-rust/releases/latest/download/MPP-Edit-Windows-x64.zip) | ~7.5 MB |
 
-所有版本的 SHA-256 校验值见 [Releases](https://github.com/limin640/mpp-edit-releases/releases) 页面，与官网 [mpp.pikaware.com](https://mpp.pikaware.com/) 展示的校验值保持一致。
+所有版本的 SHA-256 校验值见 [Releases](https://github.com/limin640/mpp-edit-rust/releases) 页面，与官网 [mpp.pikaware.com](https://mpp.pikaware.com/) 展示的校验值保持一致。
 
 查看器功能开箱即用、永久免费；如需完整编辑与保存能力，请前往官网购买或激活会员：
 
